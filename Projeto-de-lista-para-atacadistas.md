@@ -9,7 +9,7 @@ Estagiando no Itaú <br>
 Estudante da ciência da computação, 20 anos, participante do projeto Apple Developer Academy <br>
 Graduado como técnico de informática na ETEC de São Paulo <br>
 Desenvolvendo um projeto de Iniciação Científica 
-
+<img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/DSC_0045.JPG" width="200"> 
 
 ## André Naoki
 
