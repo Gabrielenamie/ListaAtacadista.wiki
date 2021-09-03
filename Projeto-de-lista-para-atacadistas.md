@@ -13,5 +13,5 @@ Desenvolvendo um projeto de Iniciação Científica <br><br>
 
 ## André Naoki
 Estudante da ciência da computação, 20 anos, participante na startup Digital&ceo <br>
-Fazendo estágio voluntario <br>
+Fazendo estágio voluntário <br>
 
