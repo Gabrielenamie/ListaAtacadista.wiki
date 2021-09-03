@@ -12,4 +12,6 @@ Desenvolvendo um projeto de Iniciação Científica <br><br>
 <img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/DSC_0045.JPG" width="200"> 
 
 ## André Naoki
+Estudante da ciência da computação, 20 anos, participante na startup Digital&ceo <br>
+Fazendo estágio voluntario <br>
 
