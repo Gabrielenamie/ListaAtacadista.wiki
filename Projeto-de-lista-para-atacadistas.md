@@ -2,7 +2,7 @@
 
 ## Gabriele Namie
 Estudante da ciência da computação, 20 anos, participante do projeto Apple Developer Academy <br>
-Estagiando no Itaú
+Estagiando no Itaú <br>
 <img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/F9F8935B-64A9-47BA-8DB8-FB1D817E7BCE.jpeg" width="200"> 
 
 ## Vitor Noda
