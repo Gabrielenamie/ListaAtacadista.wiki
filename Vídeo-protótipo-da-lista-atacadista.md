@@ -1,4 +1,5 @@
 ## Vídeo do protótipo:
 <br>
-<video src="ListaAtacadista/videoPrototipo.mp4" poster="image0.jpg" width="320" height="200" controls preload></video>
+Gravamos um video que mostra a usabilidade do nosso app, para acessar click link a baixo.<br>
+Caso queira quer o projeto no figma esse é o link <br>
 [Acessar o Figma](https://www.figma.com/file/cddPmhiPPliX4uObiwVtWN/Untitled?node-id=1%3A28)
