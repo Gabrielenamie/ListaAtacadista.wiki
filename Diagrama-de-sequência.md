@@ -2,7 +2,7 @@
 ## Passo a Passo
  1. Usuário acessa a lista de produtos(viewLista)
  2. Sistema retorna lista completa
- 3. Usuário add item na lista (nome_lic)
+ 3. Usuário acessa item na lista (nome_lic)
  4. Sistema retorna página da licença
  5. Usuário adiciona uma licença ao carrinho (nome_lic, duracao_lic, preco_lic)
  6. Sistema atualiza o carrinho
