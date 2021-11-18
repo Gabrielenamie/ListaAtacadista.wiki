@@ -4,7 +4,7 @@
  2. Sistema retorna lista completa
  3. Usuário acessa item na lista ()
  4. Sistema retorna item escolhido da lista
- 5. Usuário adiciona/edita item da lista()
+ 5. Usuário adiciona/edita item da lista(Nome,QntEsperada)
  6. Sistema atualiza a lista de produtos
  7. Usuário finaliza pedido (nome_lic, duracao_lic, preco_lic)
  8. Sistema exibe formulário de pagamento
