@@ -2,7 +2,7 @@
 ## Passo a Passo
  1. Usuário acessa a lista de produtos -> viewLista
  2. Sistema retorna lista completa
- 3. Usuário acessa item na lista -> viewItemLista
+ 3. Usuário acessa item na lista -> viewItemDaLista
  4. Sistema retorna item escolhido da lista
  5. Usuário adiciona/edita item da lista(Nome,QntEsperada)
  6. Sistema atualiza a lista de produtos
