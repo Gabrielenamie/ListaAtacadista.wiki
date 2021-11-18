@@ -15,8 +15,9 @@
  2. Sistema retorna relatório
  3. Usuário atualiza banco de dados do relatório
  4. Sistema retorna banco de dados atualizado
- 5. Usuário adiciona/edita item da lista(Nome,QntEsperada)
- 6. Sistema atualiza a lista de produtos
+ 5. Usuário realiza pedido de compartilhamento
+ 6. Sistema retorna formas de compartilhar o relatório 
+ 7.
 
 #  Modelo de Interação
 <img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/DigramaUML.png" width="800"> 
