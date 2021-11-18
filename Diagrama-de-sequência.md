@@ -12,7 +12,7 @@
 ### Passo a Passo
 
  1. Usuário acessa página de gerar relatório(Lista, listaNome, data)
- 2. Sistema retorna lista completa
+ 2. Sistema retorna relatório
  3. Usuário acessa item na lista -> viewItemDaLista
  4. Sistema retorna item escolhido da lista
  5. Usuário adiciona/edita item da lista(Nome,QntEsperada)
