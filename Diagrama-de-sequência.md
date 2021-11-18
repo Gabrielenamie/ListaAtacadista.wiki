@@ -13,8 +13,8 @@
 
  1. Usuário acessa página de gerar relatório(Lista, listaNome, data)
  2. Sistema retorna relatório
- 3. Usuário acessa item na lista -> viewItemDaLista
- 4. Sistema retorna item escolhido da lista
+ 3. Usuário atualiza banco de dados do relatório
+ 4. Sistema retorna banco de dados atualizado
  5. Usuário adiciona/edita item da lista(Nome,QntEsperada)
  6. Sistema atualiza a lista de produtos
 
