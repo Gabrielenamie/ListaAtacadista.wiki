@@ -11,7 +11,7 @@
 ## Segundo caso de uso: 
 ### Passo a Passo
 
- 1. Usuário acessa página de gerar relatório(listaNome, data)
+ 1. Usuário acessa página de gerar relatório(Lista, listaNome, data)
  2. Sistema retorna lista completa
  3. Usuário acessa item na lista -> viewItemDaLista
  4. Sistema retorna item escolhido da lista
