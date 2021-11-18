@@ -17,7 +17,8 @@
  4. Sistema retorna banco de dados atualizado
  5. Usuário realiza pedido de compartilhamento
  6. Sistema retorna formas de compartilhar o relatório 
- 7.
+ 7. Usuário fecha a página do relatório
+ 8. Sistema carrega todos os relatórios na página
 
 #  Modelo de Interação
 <img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/DigramaUML.png" width="800"> 
