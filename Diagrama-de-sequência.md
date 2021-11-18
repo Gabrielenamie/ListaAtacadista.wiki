@@ -1,6 +1,6 @@
 #  Modelo de Interação
 ## Passo a Passo
-### 1. Usuário pesquisa licenças (nome_lic)
+ 1. Usuário pesquisa licenças (nome_lic)
 ### 2. Sistema retorna licenças
 ### 3. Usuário solicita mais detalhes da licença (nome_lic)
 ### 4. Sistema retorna página da licença
