@@ -8,6 +8,9 @@
  5. Usuário adiciona/edita item da lista(Nome,QntEsperada)
  6. Sistema atualiza a lista de produtos
 
+#  Modelo de Interação
+<img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/DigramaUML.png" width="800"> 
+
 ## Segundo caso de uso: 
 ### Passo a Passo
 
