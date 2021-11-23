@@ -9,7 +9,7 @@
  6. Sistema atualiza a lista de produtos
 
 #  Modelo de Interação
-<img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/AddItemInteracao.png" width="800"> 
+<img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/addItemInteracao1.png" width="800"> 
 
 # Modelo detalhado
 <img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/Caso2Detalhado.png" width="800"> 
