@@ -29,4 +29,4 @@
 <img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/Time%20Constraints%20(Hospital%20Bed%20Allocation).jpeg" width="800"> 
 
 # Modelo detalhado
-<img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/CasoDetalhado.png" width="800"> 
+<img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/Time%20Constraints%20.jpeg" width="800"> 
