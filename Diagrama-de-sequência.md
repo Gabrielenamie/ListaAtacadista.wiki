@@ -12,7 +12,7 @@
 <img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/addItemInteracao1.png" width="800"> 
 
 # Modelo detalhado
-<img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/Caso2Detalhado.png" width="800"> 
+<img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/Untitled2-Copy_of_Page-1_1.png" width="800"> 
 
 ## Segundo caso de uso: 
 ### Passo a Passo
