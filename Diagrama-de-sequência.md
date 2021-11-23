@@ -30,4 +30,4 @@
 <img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/caso2Interacao.png" width="800"> 
 
 # Modelo detalhado
-<img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/DiagramaDeSequenciaDetalhado.png" width="800"> 
+<img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/CasoDetalhado.png" width="800"> 
