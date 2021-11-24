@@ -1,4 +1,4 @@
 ## Diagrama de classes de projeto
 
-### Criar Rotas
+### Criar Rota
 <img src="https://github.com/Gabrielenamie/ListaAtacadista/blob/main/Classesproj2.jpeg" width="800"> 
